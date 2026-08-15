@@ -1,0 +1,8 @@
+:root { color-scheme: dark; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #05070b; }
+body { display: grid; place-items: center; }
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; background: #0b0e14; box-shadow: 0 0 80px #000; }
+canvas { display: block; width: 100%; height: 100%; outline: none; }
+.hint { position: absolute; right: 14px; bottom: -25px; margin: 0; color: #465064; font-size: clamp(8px, 1vw, 12px); letter-spacing: .08em; }
+@media (max-aspect-ratio: 16/9) { .hint { bottom: 6px; } }
